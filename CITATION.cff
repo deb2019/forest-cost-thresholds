@@ -5,7 +5,7 @@ title: "Forest cost thresholds: experiments and decision recovery"
 authors:
   - family-names: Roy
     given-names: Debashis
-version: 1.0.0
+version: 1.1.0
 abstract: "Code and results for comparing decision thresholds in cost-weighted random forests, with finite-ensemble bounds for recovering historical decisions."
 keywords:
   - random forests

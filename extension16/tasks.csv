@@ -1,0 +1,17 @@
+Task,ID,File,Target,Input,Removed,Used,Features,Positive,Percent,Dropped
+ClaMP malware,D001,ClaMP_Imbalanced.csv,class,3032,0,3032,69,544,17.94,
+Link phishing,D002,pre_link_phishing_imb.csv,status,10861,8,10853,84,1137,10.48,"Unnamed: 0,url"
+Android malware,D004,AndroidMalware_Imbalanced.csv,Result,5392,44,5348,86,503,9.41,
+Web phishing,D006,Phishing_Imb_Pre.csv,label,4206,0,4206,56,895,21.28,
+Loan status,D021,ready_loan_data.csv,loan_status,4269,0,4269,11,1613,37.78,
+Insurance fraud,D039,pre_ins_fraud.csv,fraud_reported,1000,0,1000,33,247,24.7,
+AI4I failure,D075,ai4i2020_preprocessed.csv,Machine failure,10000,0,10000,6,339,3.39,"TWF,HDF,PWF,OSF,RNF"
+Alzheimer diagnosis,D058,pre_alzheimers_disease.csv,Diagnosis,2149,0,2149,32,760,35.37,"PatientID,DoctorInCharge"
+Breast cancer status,D059,Breast_Cancer_Preprocessed.csv,Status,4024,28,3996,14,615,15.39,Survival Months
+ICU mortality,D063,ICU_Death_Prediction_Preprocessed.csv,target,3600,0,3600,119,503,13.97,
+Airline reviews,pre_airline_dataset,pre_airline_dataset.csv,Target,724,307,417,6,129,30.94,rating
+Seismic bumps,seismic_bumps_preprocessed,seismic_bumps_preprocessed.csv,class,2584,12,2572,24,170,6.61,
+Fetal health,fetal_health_preprocessed,fetal_health_preprocessed.csv,binary_target,1281,11,1270,21,121,9.53,
+Rice variety,rice_binary_more_imbalanced,rice_binary_more_imbalanced.csv,Class,2506,0,2506,7,326,13.01,
+Ozone,ozone_preprocessed,ozone_preprocessed.csv,target,2534,9,2525,72,160,6.34,
+Company bankruptcy,bankruptcy_company_pre,bankruptcy_company_pre.csv,Bankrupt,6819,0,6819,95,220,3.23,

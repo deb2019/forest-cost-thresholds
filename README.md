@@ -4,6 +4,13 @@ Research code for **Leaf size, validation loss and recovery of historical decisi
 
 [Worked examples](Walkthrough.ipynb) · [Results workbook](Forest_Final_Results.xlsx) · [Reproduction guide](docs/REPRODUCTION.md) · [Datasets](docs/DATASETS.md) · [Citation](CITATION.cff)
 
+## Revised manuscript | 16 additional tasks
+[Extension workbook](extension16/Forest_16_Task_Results.xlsx) · [Data inventory and instructions](extension16/README.md)
+
+The original nine UCI tasks and the additional 16 processed tasks use separate protocols. The additional analysis found a reversal on 14 of 16 tasks. Validation selected the cheaper fixed rule in 87 of 96 comparisons. Independent threshold tuning on the weighted score improved mean loss on 12 tasks. See Sections 6.4 and 7.7.
+
+Run `python extension16/check.py` after installing requirements to verify the new tables offline. Full extension refitting requires separately obtained processed files with matching hashes. The commands and Word table snapshot below apply to the original nine-task study only.
+
 ## What the experiments ask
 
 Suppose a missed event costs 50 times as much as a false alarm. A forest is trained with a positive weight of 50. Should the decision threshold stay at 0.5 or move to 1/51?
