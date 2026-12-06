@@ -1,0 +1,17 @@
+file,rows,V2 comparison
+exploration/diagnostics.csv,330,Identical bytes
+exploration/external_diagnostics.csv,60,Identical bytes
+exploration/external_policies.csv,780,Identical bytes
+exploration/means.csv,24,Identical bytes
+exploration/mechanisms.csv,24,Identical bytes
+exploration/paired.csv,186,Identical bytes
+exploration/policies.csv,3300,Identical bytes
+verification/comparison.csv,11,Identical bytes
+verification/coverage.csv,10800,Identical bytes
+verification/decision.csv,5400,Identical bytes
+verification/diagnostics_pilot.csv,50,Same values after matching named columns
+verification/loss.csv,170,Identical bytes
+verification/phase.csv,170,Identical bytes
+verification/pilot.csv,50,Same values after matching named columns
+verification/rules.csv,15,Identical bytes
+verification/task_means.csv,5,Identical bytes

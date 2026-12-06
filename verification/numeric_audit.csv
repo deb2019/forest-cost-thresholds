@@ -1,0 +1,173 @@
+location,quantity,display,recomputed
+Table 2,Steel [29] records,"1,941",1941.0
+Table 2,Steel [29] positive,190,190.0
+Table 2,Steel [29] positive_pct,9.79,9.788768675940238
+Table 2,Pump [30] records,"2,205",2205.0
+Table 2,Pump [30] positive,492,492.0
+Table 2,Pump [30] positive_pct,22.31,22.312925170068027
+Table 2,Credit [31] records,"30,000",30000.0
+Table 2,Credit [31] positive,"6,636",6636.0
+Table 2,Credit [31] positive_pct,22.12,22.12
+Table 2,Spam [32] records,"4,601",4601.0
+Table 2,Spam [32] positive,"1,813",1813.0
+Table 2,Spam [32] positive_pct,39.40,39.404477287546186
+Table 2,Scania APS [33] records,"76,000",76000.0
+Table 2,Scania APS [33] positive,"1,375",1375.0
+Table 2,Scania APS [33] positive_pct,1.81,1.8092105263157896
+Table 2,German [34] records,"1,000",1000.0
+Table 2,German [34] positive,300,300.0
+Table 2,German [34] positive_pct,30.00,30.0
+Table 2,Landsat [35] records,"6,435",6435.0
+Table 2,Landsat [35] positive,626,626.0
+Table 2,Landsat [35] positive_pct,9.73,9.72804972804973
+Table 2,MAGIC [36] records,"19,020",19020.0
+Table 2,MAGIC [36] positive,"6,688",6688.0
+Table 2,MAGIC [36] positive_pct,35.16,35.16298633017876
+Table 2,Page [37] records,"5,473",5473.0
+Table 2,Page [37] positive,560,560.0
+Table 2,Page [37] positive_pct,10.23,10.232048236798832
+Table 3,Steel RF 1,−19.429,-19.429270297494032
+Table 3,Steel RF 20,58.805,58.80482676018793
+Table 3,Pump RF 1,−38.152,-38.15212776799916
+Table 3,Pump RF 20,64.918,64.91824649903249
+Table 3,Credit RF 1,−74.702,-74.70188060394892
+Table 3,Credit RF 20,102.737,102.7374332171893
+Table 3,Spam RF 1,−33.876,-33.876221498371336
+Table 3,Spam RF 20,236.265,236.26492942453856
+Table 3,Scania RF 1,−423.250,-423.25
+Table 3,Scania RF 20,97.375,97.375
+Table 3,Scania ET 1,−478.812,-478.8125
+Table 3,Scania ET 20,232.188,232.1875
+Table 3,Scania WB 1,−223.625,-223.625
+Table 3,Scania WB 20,140.750,140.75
+Table 3,German RF 1,−391.667,-391.6666666666667
+Table 3,German RF 20,161.667,161.66666666666666
+Table 3,German ET 1,−493.333,-493.3333333333333
+Table 3,German ET 20,115.000,115.0
+Table 3,German WB 1,65.000,65.0
+Table 3,German WB 20,131.667,131.66666666666666
+Table 3,Landsat RF 1,−149.464,-149.46376811594195
+Table 3,Landsat RF 20,73.275,73.27536231884054
+Table 3,Landsat ET 1,−171.051,-171.05072463768124
+Table 3,Landsat ET 20,159.551,159.55072463768113
+Table 3,Landsat WB 1,−47.928,-47.92753623188407
+Table 3,Landsat WB 20,105.703,105.70289855072463
+Table 3,MAGIC RF 1,−47.738,-47.73794954936329
+Table 3,MAGIC RF 20,55.061,55.06100303336018
+Table 3,MAGIC ET 1,−42.759,-42.759474837649385
+Table 3,MAGIC ET 20,190.005,190.00542627711627
+Table 3,MAGIC WB 1,22.321,22.321212688437253
+Table 3,MAGIC WB 20,72.016,72.01611593029389
+Table 3,Page RF 1,−35.666,-35.66553292298435
+Table 3,Page RF 20,41.589,41.58935199624211
+Table 3,Page ET 1,−23.134,-23.13368155369182
+Table 3,Page ET 20,105.929,105.92949783311906
+Table 3,Page WB 1,−5.928,-5.927659607015367
+Table 3,Page WB 20,36.199,36.19895349300763
+Table 4,W FP,292,292.0
+Table 4,W FN,25,25.0
+Table 4,W Total,"15,420",15420.0
+Table 4,D FP,"3,100",3100.0
+Table 4,D FN,0,0.0
+Table 4,D Total,"31,000",31000.0
+Table 4,R FP,918,918.0
+Table 4,R FN,7,7.0
+Table 4,R Total,"12,680",12680.0
+Table 4,Tuned weighted cutoff FP,629,629.0
+Table 4,Tuned weighted cutoff FN,9,9.0
+Table 4,Tuned weighted cutoff Total,"10,790",10790.0
+Table 4,Isotonic weighted score FP,636,636.0
+Table 4,Isotonic weighted score FN,9,9.0
+Table 4,Isotonic weighted score Total,"10,860",10860.0
+Table 4,T FP,853,853.0
+Table 4,T FN,3,3.0
+Table 4,T Total,"10,030",10030.0
+Table 4,Tuned ordinary cutoff FP,655,655.0
+Table 4,Tuned ordinary cutoff FN,8,8.0
+Table 4,Tuned ordinary cutoff Total,"10,550",10550.0
+Table 5,Scania purityRule,137.53,137.53125
+Table 5,Scania Select,88.84,88.84375
+Table 5,Scania T,71.38,71.375
+Table 5,Scania TunedT,69.50,69.5
+Table 5,Scania G,80.34,80.34375
+Table 5,Scania Iso,80.56,80.5625
+Table 5,German purityRule,535.83,535.8333333333334
+Table 5,German Select,535.83,535.8333333333334
+Table 5,German T,556.25,556.25
+Table 5,German TunedT,525.83,525.8333333333334
+Table 5,German G,530.42,530.4166666666666
+Table 5,German Iso,530.42,530.4166666666666
+Table 5,MAGIC purityRule,199.53,199.53200918627897
+Table 5,MAGIC Select,200.08,200.08182315381984
+Table 5,MAGIC T,199.25,199.25061524508513
+Table 5,MAGIC TunedT,210.86,210.85804470164533
+Table 5,MAGIC G,203.67,203.6678655193369
+Table 5,MAGIC Iso,204.50,204.50236007596848
+Table 5,Page purityRule,48.00,48.0028963811773
+Table 5,Page Select,46.85,46.85369527672044
+Table 5,Page T,52.36,52.35621018966083
+Table 5,Page TunedT,52.86,52.86022341497556
+Table 5,Page G,45.65,45.648200100183836
+Table 5,Page Iso,47.85,47.85306001620228
+Table 5,Landsat purityRule,210.14,210.1413043478261
+Table 5,Landsat Select,200.71,200.71014492753625
+Table 5,Landsat T,188.50,188.4981884057971
+Table 5,Landsat TunedT,191.97,191.97282608695653
+Table 5,Landsat G,181.59,181.5905797101449
+Table 5,Landsat Iso,181.25,181.24637681159422
+Table 6,Scania Jensen-1,17.706,17.70625
+Table 6,Scania Finite-1,10.400,10.4
+Table 6,Scania Counts-1,7.781,7.78125
+Table 6,Scania Finite2,12.512,12.5125
+Table 6,Scania Direct2,1.144,1.14375
+Table 6,German Jensen-1,26.167,26.166666666666668
+Table 6,German Finite-1,26.167,26.166666666666668
+Table 6,German Counts-1,24.667,24.666666666666668
+Table 6,German Finite2,26.667,26.666666666666668
+Table 6,German Direct2,2.833,2.8333333333333335
+Table 6,Landsat Jensen-1,23.317,23.316666666666663
+Table 6,Landsat Finite-1,23.317,23.316666666666663
+Table 6,Landsat Counts-1,22.200,22.2
+Table 6,Landsat Finite2,23.950,23.95
+Table 6,Landsat Direct2,0.883,0.8833333333333333
+Table 6,MAGIC Jensen-1,26.192,26.19172800560813
+Table 6,MAGIC Finite-1,26.192,26.19172800560813
+Table 6,MAGIC Counts-1,24.588,24.588152821591308
+Table 6,MAGIC Finite2,26.875,26.87521906764809
+Table 6,MAGIC Direct2,0.876,0.8762705923589205
+Table 6,Page Jensen-1,11.568,11.567732115677321
+Table 6,Page Finite-1,11.568,11.567732115677321
+Table 6,Page Counts-1,9.893,9.89345509893455
+Table 6,Page Finite2,11.994,11.993911719939119
+Table 6,Page Direct2,0.274,0.273972602739726
+Discussion,Direct,0.99,0.989268932846463
+Discussion,Finite,22.28,22.275102491249303
+Figure 3,"(32, -1)",7.19,7.188750000000001
+Figure 3,"(50, -1)",0.011,0.011250000000000001
+Figure 3,"(51, -1)",0,0.0
+Figure 3,"(52, -1)",2.58,2.5837499999999998
+Figure 3,"(64, -1)",4.17,4.1675
+Figure 3,"(102, -1)",0,0.0
+Figure 3,"(32, 2)",6.925,6.925
+Figure 3,"(52, 2)",4.61,4.6137500000000005
+Section 7.4,Steelambiguous,7.28,7.27506426735217
+Section 7.4,Steelcount_amb,2.93,2.93059125964009
+Section 7.4,Pumpambiguous,9.92,9.919354838709669
+Section 7.4,Pumpcount_amb,2.93,2.9260752688172
+Section 7.4,Creditambiguous,42.86,42.86333333333333
+Section 7.4,Creditcount_amb,33.915,33.91499999999999
+Section 7.4,Spamambiguous,19.09,19.08794788273615
+Section 7.4,Spamcount_amb,12.73,12.72529858849077
+Section 7.2,added,78.49,78.486111111111
+Section 7.2,added_R,14.72,14.7222222222221
+Section 7.2,yes_ex,-3.16,-3.1581324475317003
+Section 7.2,no_ex,30.79,30.792609624867797
+Figure 4,Simpleambiguous,2833,2833.0
+Figure 4,Simplelower,-175.5,-175.5
+Figure 4,Simpleupper,78.125,78.125
+Figure 4,Finiteambiguous,1664,1664.0
+Figure 4,Finitelower,-169.25,-169.25
+Figure 4,Finiteupper,5.1875,5.1875
+Figure 4,Countsambiguous,1245,1245.0
+Figure 4,Countslower,-144.125,-144.125
+Figure 4,Countsupper,-47.9375,-47.9375
