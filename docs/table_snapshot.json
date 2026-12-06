@@ -1,0 +1,349 @@
+[
+  [
+    [
+      "Study",
+      "Prior question",
+      "Present comparison"
+    ],
+    [
+      "Vanderschueren et al. [21]",
+      "How do training and decision strategies interact?",
+      "Hold scores fixed and vary the cutoff within each leaf setting."
+    ],
+    [
+      "Ali et al. [22]",
+      "How does threshold optimisation perform in fraud detection?",
+      "Separate a fixed cost cutoff from empirical tuning."
+    ],
+    [
+      "Phelps et al. [14]",
+      "How does analytical correction after subsampling affect forest calibration?",
+      "Remove explicit leaf weights at fixed multiplicity and bound the possible actions."
+    ],
+    [
+      "Lombardo et al. [28]",
+      "When does evaluation weighting align with classification costs?",
+      "Attribute a realised cost change to newly alerted cases."
+    ]
+  ],
+  [
+    [
+      "Dataset",
+      "Records",
+      "Positive (%)",
+      "Event",
+      "Cost or exposure"
+    ],
+    [
+      "Steel [29]",
+      "1,941",
+      "190 (9.79)",
+      "Z-scratch among defects",
+      "Log (1 + pixel area)"
+    ],
+    [
+      "Pump [30]",
+      "2,205",
+      "492 (22.31)",
+      "Severe internal leakage",
+      "Cycle energy"
+    ],
+    [
+      "Credit [31]",
+      "30,000",
+      "6,636 (22.12)",
+      "Default next month",
+      "Credit limit"
+    ],
+    [
+      "Spam [32]",
+      "4,601",
+      "1,813 (39.40)",
+      "Spam",
+      "Fixed 5"
+    ],
+    [
+      "Scania APS [33]",
+      "76,000",
+      "1,375 (1.81)",
+      "APS-related failure",
+      "Published 50"
+    ],
+    [
+      "German [34]",
+      "1,000",
+      "300 (30.00)",
+      "Bad credit, class 2",
+      "Published 5"
+    ],
+    [
+      "Landsat [35]",
+      "6,435",
+      "626 (9.73)",
+      "Class 4",
+      "First feature"
+    ],
+    [
+      "MAGIC [36]",
+      "19,020",
+      "6,688 (35.16)",
+      "Hadron",
+      "First feature"
+    ],
+    [
+      "Page [37]",
+      "5,473",
+      "560 (10.23)",
+      "Non-text block",
+      "First feature"
+    ]
+  ],
+  [
+    [
+      "Task",
+      "RF 1",
+      "RF 20",
+      "ET 1",
+      "ET 20",
+      "WB 1",
+      "WB 20"
+    ],
+    [
+      "Steel",
+      "−19.429",
+      "58.805",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    [
+      "Pump",
+      "−38.152",
+      "64.918",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    [
+      "Credit",
+      "−74.702",
+      "102.737",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    [
+      "Spam",
+      "−33.876",
+      "236.265",
+      "—",
+      "—",
+      "—",
+      "—"
+    ],
+    [
+      "Scania",
+      "−423.250",
+      "97.375",
+      "−478.812",
+      "232.188",
+      "−223.625",
+      "140.750"
+    ],
+    [
+      "German",
+      "−391.667",
+      "161.667",
+      "−493.333",
+      "115.000",
+      "65.000",
+      "131.667"
+    ],
+    [
+      "Landsat",
+      "−149.464",
+      "73.275",
+      "−171.051",
+      "159.551",
+      "−47.928",
+      "105.703"
+    ],
+    [
+      "MAGIC",
+      "−47.738",
+      "55.061",
+      "−42.759",
+      "190.005",
+      "22.321",
+      "72.016"
+    ],
+    [
+      "Page",
+      "−35.666",
+      "41.589",
+      "−23.134",
+      "105.929",
+      "−5.928",
+      "36.199"
+    ]
+  ],
+  [
+    [
+      "Policy",
+      "False alarms",
+      "Misses",
+      "Total"
+    ],
+    [
+      "W",
+      "292",
+      "25",
+      "15,420"
+    ],
+    [
+      "D",
+      "3,100",
+      "0",
+      "31,000"
+    ],
+    [
+      "R",
+      "918",
+      "7",
+      "12,680"
+    ],
+    [
+      "Tuned weighted cutoff",
+      "629",
+      "9",
+      "10,790"
+    ],
+    [
+      "Isotonic weighted score",
+      "636",
+      "9",
+      "10,860"
+    ],
+    [
+      "T",
+      "853",
+      "3",
+      "10,030"
+    ],
+    [
+      "Tuned ordinary cutoff",
+      "655",
+      "8",
+      "10,550"
+    ]
+  ],
+  [
+    [
+      "Task",
+      "Purity",
+      "Select",
+      "T",
+      "Tuned T",
+      "G",
+      "Iso"
+    ],
+    [
+      "Scania",
+      "137.53",
+      "88.84",
+      "71.38",
+      "69.50",
+      "80.34",
+      "80.56"
+    ],
+    [
+      "German",
+      "535.83",
+      "535.83",
+      "556.25",
+      "525.83",
+      "530.42",
+      "530.42"
+    ],
+    [
+      "MAGIC",
+      "199.53",
+      "200.08",
+      "199.25",
+      "210.86",
+      "203.67",
+      "204.50"
+    ],
+    [
+      "Page",
+      "48.00",
+      "46.85",
+      "52.36",
+      "52.86",
+      "45.65",
+      "47.85"
+    ],
+    [
+      "Landsat",
+      "210.14",
+      "200.71",
+      "188.50",
+      "191.97",
+      "181.59",
+      "181.25"
+    ]
+  ],
+  [
+    [
+      "Task",
+      "Simple",
+      "Finite",
+      "Counts",
+      "Finite, 2 dp",
+      "Direct, 2 dp"
+    ],
+    [
+      "Scania",
+      "17.706",
+      "10.400",
+      "7.781",
+      "12.512",
+      "1.144"
+    ],
+    [
+      "German",
+      "26.167",
+      "26.167",
+      "24.667",
+      "26.667",
+      "2.833"
+    ],
+    [
+      "Landsat",
+      "23.317",
+      "23.317",
+      "22.200",
+      "23.950",
+      "0.883"
+    ],
+    [
+      "MAGIC",
+      "26.192",
+      "26.192",
+      "24.588",
+      "26.875",
+      "0.876"
+    ],
+    [
+      "Page",
+      "11.568",
+      "11.568",
+      "9.893",
+      "11.994",
+      "0.274"
+    ]
+  ]
+]
